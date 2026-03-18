@@ -32,7 +32,7 @@ Pipeline also runs on every pull request (PR) to the main branch
 
 * Ensures the project builds successfully before deployment
 
-* ### Quality Gates
+### Quality Gates
 
 * The pipeline will fail if:
 
@@ -44,7 +44,7 @@ Pipeline also runs on every pull request (PR) to the main branch
 
 * Only clean and tested code is allowed to be merged into the main branch
 
-* ### Security
+### Security
 
 * Dependabot is used to monitor and update project dependencies
 
@@ -54,6 +54,6 @@ Pipeline also runs on every pull request (PR) to the main branch
 
 ### Deployment
 
-The application can be deployed automatically using platforms like Vercel or Netlify
+* The application can be deployed automatically using platforms like Vercel or Netlify
 
-Deployment is triggered after successful pipeline completion
+* Deployment is triggered after successful pipeline completion
